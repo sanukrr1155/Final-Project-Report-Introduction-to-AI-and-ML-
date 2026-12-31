@@ -1,4 +1,4 @@
-# Viva Cheat-Sheet: Telecom Churn and CLV
+# Sanu Kumar-Sheet: Telecom Churn and CLV
 
 ## 1. Why these algorithms?
 
